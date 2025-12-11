@@ -1,0 +1,239 @@
+nav {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+  padding: 15px 0;
+  background-color: rgb(224, 209, 238);
+  color: rgb(142, 50, 228);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  align-items: center;
+}
+
+nav > h1 {
+  cursor: pointer;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  padding-right: 40px;
+  position: relative;
+}
+
+.search input {
+  height: 35px;
+  outline: none;
+  border: none;
+  box-shadow: rgba(0, 0, 0, 0.06) 1px 2px 8.5px 0px;
+  border-radius: 20px;
+  padding: 0 10px;
+  width: 250px;
+  font-size: 18px;
+}
+
+.search i {
+  position: absolute;
+  right: 45px;
+  cursor: pointer;
+}
+
+.cart-btn {
+  background-color: rgb(142, 50, 228);
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  box-shadow: rgba(0, 0, 0, 0.06) 1px 2px 8.5px 0px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.cart-btn i {
+  font-size: 22px;
+  color: white;
+}
+
+.signIn-btn {
+  margin-left: 10px;
+  border: none;
+  border-radius: 25px;
+  height: 40px;
+  width: 120px;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.5s;
+}
+
+.signIn-btn i {
+  font-size: 20px;
+  margin-right: 5px;
+  box-shadow: rgba(0, 0, 0, 0.06) 1px 2px 8.5px 0px;
+}
+
+.cart-btn:hover,
+.signIn-btn:hover {
+  box-shadow: 0 0 10px grey;
+}
+
+.container {
+  display: none;
+  width: 100%;
+  position: fixed;
+  height: 2000px;
+  top: 70px;
+  background-color: rgba(0, 255, 255, 0.425);
+}
+
+.container.active {
+  display: block;
+}
+
+.sign-in-form {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 0 10px grey;
+  padding: 10px;
+  border-radius: 15px;
+  width: 350px;
+  background-color: rgb(255, 253, 253);
+  z-index: 100;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.field input {
+  outline: none;
+  border: none;
+  border-bottom: 1px solid black;
+  height: 30px;
+}
+
+.sign-in-form p {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.sign-in-form > button {
+  width: 100%;
+  margin-top: 10px;
+  height: 35px;
+  border: none;
+  background-color: rgb(132, 63, 196);
+  font-size: 18px;
+  color: white;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.sign-in-form > button:hover {
+  background-color: rgb(73, 54, 219);
+}
+
+.close {
+  position: absolute;
+  width: 30px;
+  right: 0;
+  top: 0;
+  height: 30px;
+  border-radius: 5px 15px 5px 5px;
+  border: none;
+  background-color: rgb(255, 0, 0);
+  color: white;
+  cursor: pointer;
+  transition: 0.5s;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.close:hover {
+  background-color: rgb(207, 19, 19);
+  box-shadow: 0 0 3px grey;
+}
+
+.sign-up-form.active {
+  display: block;
+}
+
+.sign-up-form {
+  display: none;
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 0 10px grey;
+  padding: 10px;
+  border-radius: 15px;
+  width: 450px;
+  background-color: rgb(255, 253, 253);
+  z-index: 110;
+}
+
+.container-inner {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.left,
+.right {
+  width: 50%;
+}
+
+.sign-up-form > button {
+  width: 100%;
+  margin-top: 10px;
+  height: 35px;
+  border: none;
+  background-color: rgb(132, 63, 196);
+  font-size: 18px;
+  color: white;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.sign-up-form > button:hover {
+  background-color: rgb(73, 54, 219);
+}
+
+.sign-up-form .field input {
+  border: 1px solid black;
+  padding: 0 5px;
+  border-radius: 10px;
+}
+
+.sign-up-form .field label {
+  margin-bottom: 5px;
+  text-align: left;
+  margin-left: 5px;
+  font-size: 18px;
+}
+
+.field select {
+  height: 30px;
+  outline: none;
+  border: 1px solid black;
+  border-radius: 10px;
+}

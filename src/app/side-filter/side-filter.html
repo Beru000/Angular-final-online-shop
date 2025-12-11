@@ -1,0 +1,35 @@
+<div class="container">
+  <h1>Filter</h1>
+  <div class="filter">
+    <div class="category">
+      <h3>Categories</h3>
+      <ul>
+        <li (click)="filterCat('all')" [class.active]="categoryId === 'all'">all</li>
+        @for (item of categoryList; track $index) {
+        <li (click)="filterCat(item.id)" [class.active]="categoryId === item.id">
+          {{ item.name }}
+        </li>
+        }
+      </ul>
+    </div>
+    <div class="brand">
+      <h3>Brands</h3>
+      <ul>
+        @for (item of brandList; track $index) {
+        <li (click)="filterBrand(item)" [class.active]="brandName === item">{{ item }}</li>
+        }
+      </ul>
+    </div>
+    <div class="price">
+      <label for="">Select Price:</label>
+      <input id="minPrice" type="number" placeholder="From" [(ngModel)]="minPrice" />
+      <input id="maxPrice" type="number" placeholder="To" [(ngModel)]="maxPrice" />
+    </div>
+    <div class="rating">
+      <label for="">Rating:</label>
+      <input id="rating" type="number" placeholder="0" max="5" min="1" [(ngModel)]="rating" />
+    </div>
+    <button class="apply" (click)="filterAll()">Apply</button>
+    <button class="reset" (click)="reset()">Reset</button>
+  </div>
+</div>

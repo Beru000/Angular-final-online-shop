@@ -1,0 +1,53 @@
+@if (cartItems.length>0) {
+<div class="cart-container">
+  <div class="left-cart">
+    <div class="cartHeader">
+      <h1>Shopping Cart</h1>
+      <h4>{{ totalQuantity }} items</h4>
+    </div>
+
+    <div class="cart-list">
+      @for (item of cartItems; track $index) {
+      <div class="list">
+        <img [src]="item.images[0]" width="50" alt="" />
+        <div class="title">
+          <h4 [style.color]="'grey'">{{ item.category.name }}</h4>
+          <h4>{{ item.title }}</h4>
+        </div>
+        <div class="quantity">
+          <button (click)="decQ(item)" [disabled]="item.quantity == 1">-</button>
+          <p>{{ item.quantity }}</p>
+          <button (click)="incQ(item)">+</button>
+        </div>
+        <p>${{ item.price.current }}</p>
+        <button (click)="delItem(item)">X</button>
+      </div>
+      }
+    </div>
+    <button class="remove" (click)="delCart()">Remove All</button>
+  </div>
+  <div class="right-cart">
+    <h1>Summary</h1>
+    <div class="total">
+      <h2>TOTAL ITEMS</h2>
+      <h2>{{ totalQuantity }}</h2>
+    </div>
+    <div class="total">
+      <h2>TOTAL PRICE</h2>
+      <h2>${{ totalPrice }}</h2>
+    </div>
+    <button (click)="checkout()">CHECKOUT</button>
+  </div>
+</div>
+} @else {
+<div class="cont">
+  <div class="empty">
+    <img
+      src="https://www.vinsolutions.com/wp-content/uploads/sites/2/vinsolutions/media/Vin-Images/news-blog/Empty_Shopping_Cart_blog.jpg"
+      alt=""
+    />
+    <button routerLink="/">Go To Shopping</button>
+  </div>
+</div>
+
+}

@@ -1,0 +1,21 @@
+<div class="container">
+  <img [src]="userData.avatar" alt="" />
+  <div class="info">
+    <h1>{{ userData.firstName }} {{ userData.lastName }}</h1>
+    <h4>Lorem ipsum dolor sit amet consectetur.</h4>
+    <div class="botom-info">
+      <p>
+        <i _ngcontent-ng-c2184539655="" class="fa-solid fa-location-dot"></i> {{ userData.address }}
+      </p>
+      <p>
+        <i _ngcontent-ng-c2184539655="" class="fa-solid fa-phone-volume"></i> {{ userData.phone }}
+      </p>
+      <p><i _ngcontent-ng-c2184539655="" class="fa-solid fa-envelope"></i> {{ userData.email }}</p>
+    </div>
+  </div>
+  <div class="update-info">
+    <button>Update Profile</button>
+    <button>Change Password</button>
+    <button (click)="logOutUser()">Sign Out</button>
+  </div>
+</div>

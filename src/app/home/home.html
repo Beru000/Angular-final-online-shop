@@ -1,0 +1,19 @@
+<section>
+  <div class="filter"><app-side-filter></app-side-filter></div>
+  <div class="main">
+    <h1>Electronics</h1>
+    <div class="cards">
+      @for (item of allProducts.products; track $index) {
+      <div class="card">
+        <div class="inner" routerLink="/details/{{ item._id }}">
+          <img [src]="item.thumbnail" alt="" />
+          <h4>{{ item.title }}</h4>
+          <h2>Price: {{ item.price.current }}$</h2>
+          <p>Rating: {{ item.rating }}</p>
+        </div>
+        <button (click)="addToCart(item._id)">Add To Cart</button>
+      </div>
+      }
+    </div>
+  </div>
+</section>

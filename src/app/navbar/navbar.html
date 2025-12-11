@@ -1,0 +1,92 @@
+<nav>
+  <h1 routerLink="/">Online Shop</h1>
+  <div class="buttons">
+    <div class="search">
+      <input type="text" placeholder="Search..." />
+      <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+    </div>
+    <button class="cart-btn" routerLink="/cart"><i class="fa-solid fa-cart-shopping"></i></button>
+    <button class="cart-btn" routerLink="/profile"><i class="fa-solid fa-address-card"></i></button>
+    <button class="signIn-btn" (click)="toggleSignIn()">
+      <i class="fa-regular fa-circle-user"></i> Sign In
+    </button>
+  </div>
+  <div class="container" [class.active]="isActive">
+    <form class="sign-in-form" [formGroup]="formInfoIn" (ngSubmit)="signIn()">
+      <div class="card">
+        <button type="button" class="close" (click)="toggleSignIn()">X</button>
+        <div class="field">
+          <label>Email</label>
+          <input type="email" formControlName="email" />
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input type="password" formControlName="password" />
+        </div>
+      </div>
+      <button type="submit" (click)="toggleSignIn()">SIGN IN</button>
+      <p>Dont have an account?</p>
+      <button type="button" (click)="toggleSignUp()">SIGN UP</button>
+    </form>
+
+    <form
+      class="sign-up-form"
+      [class.active]="isSignUp"
+      [formGroup]="formInfo"
+      (ngSubmit)="register()"
+    >
+      <div class="container-inner">
+        <button type="button" class="close" (click)="toggleSignIn()">X</button>
+        <div class="left">
+          <div class="field">
+            <label for="">First Name</label>
+            <input type="text" formControlName="firstName" />
+          </div>
+          <div class="field">
+            <label for="">Last Name</label>
+            <input type="text" formControlName="lastName" />
+          </div>
+          <div class="field">
+            <label for="">Age</label>
+            <input type="number" formControlName="age" />
+          </div>
+          <div class="field">
+            <label for="">email</label>
+            <input type="email" formControlName="email" />
+          </div>
+          <div class="field">
+            <label for="">Password</label>
+            <input type="password" formControlName="password" />
+          </div>
+        </div>
+        <div class="right">
+          <div class="field">
+            <label for="">Address</label>
+            <input type="text" formControlName="address" />
+          </div>
+          <div class="field">
+            <label for="">Phone</label>
+            <input type="text" formControlName="phone" />
+          </div>
+          <div class="field">
+            <label for="">Zipcode</label>
+            <input type="text" formControlName="zipcode" />
+          </div>
+          <div class="field">
+            <label for="">Avatar</label>
+            <input type="text" formControlName="avatar" />
+          </div>
+          <div class="field">
+            <label for="">Gender</label>
+            <select formControlName="gender">
+              <option value="MALE">Male</option>
+              <option value="FEMALE">Female</option>
+              <option value="OTHER">Other</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <button type="submit" (click)="toggleSignIn()">Register</button>
+    </form>
+  </div>
+</nav>

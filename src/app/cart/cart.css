@@ -1,0 +1,150 @@
+.cart-container {
+  max-width: 1200px;
+  min-height: 650px;
+  margin: 20px auto;
+  display: flex;
+  box-shadow: 0 0 10px 2px grey;
+  border-radius: 10px;
+}
+
+.left-cart {
+  width: 70%;
+  padding: 30px;
+}
+
+.cartHeader {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 30px;
+  align-items: center;
+}
+
+.list {
+  padding: 20px;
+  border-top: 1px solid grey;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  width: 300px;
+}
+
+.quantity {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.quantity button {
+  padding: 8px;
+  background-color: transparent;
+  border: 1px solid grey;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.quantity button:hover {
+  background-color: black;
+  color: white;
+}
+
+.list > button {
+  padding: 7px;
+  background-color: red;
+  border: none;
+  border-radius: 3px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.list > button:hover {
+  background-color: rgb(185, 16, 16);
+}
+
+.remove {
+  display: block;
+  margin-left: auto;
+  padding: 8px 15px;
+  background-color: black;
+  color: white;
+  font-family: 'Tilt Neon', sans-serif;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.remove:hover {
+  background-color: rgb(170, 14, 14);
+}
+
+.right-cart {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 60px 30px;
+  background-color: #dddddd;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid grey;
+  padding-top: 40px;
+  font-family: 'Tilt Neon', sans-serif;
+}
+
+.right-cart button {
+  height: 50px;
+  background-color: black;
+  color: white;
+  border: none;
+  font-family: 'Tilt Neon', sans-serif;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.right-cart button:hover {
+  background-color: rgb(7, 9, 116);
+}
+
+.cont {
+  background-color: aqua;
+  width: 100%;
+  height: 91.99vh;
+}
+.empty {
+  width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.empty img {
+  margin-top: 30px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.empty button {
+  margin-top: 20px;
+  width: 200px;
+  height: 40px;
+  background-color: blueviolet;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.empty button:hover {
+  background-color: rgb(105, 32, 173);
+  box-shadow: 0 0 10px grey;
+}

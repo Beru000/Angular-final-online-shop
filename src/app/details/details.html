@@ -1,0 +1,41 @@
+<div class="container">
+  <div class="left">
+    <img class="main-img" [src]="activeImage" alt="" />
+    <div class="other-images">
+      @for (item of productData.images; track $index) { @if ($index<3) {
+      <img (click)="setActImg(item)" [class.active]="activeImage == item" [src]="item" alt="" />
+      } }
+    </div>
+  </div>
+  <div class="middle">
+    <h2>{{ productData.title }}</h2>
+    <div class="rating">
+      @for (star of [1, 2, 3, 4, 5]; track star) { @if (star <= productData.rating) {
+      <i class="fa-solid fa-star"></i>
+      } @else if (star - 0.5 <= productData.rating) {
+      <i class="fa-solid fa-star-half-stroke"></i>
+      } @else {
+      <i class="fa-regular fa-star"></i>
+      } }
+      <span>{{ productData.rating }}</span>
+    </div>
+    <h4>@if (productData.stock>0) { In stock } @else {Out of Stock}</h4>
+    <ul>
+      <li>Category: {{ productData.category.name }}</li>
+      <li>Brand: {{ productData.brand }}</li>
+      <li>Issue Date: {{ productData.issueDate | date : 'MMM dd, yyyy' }}</li>
+    </ul>
+    <h3>Description</h3>
+    <p>{{ productData.description }}</p>
+  </div>
+
+  <div class="right">
+    <h1>Price ${{ productData.price.current }}</h1>
+    <div class="quantity">
+      <button (click)="decQ()" [disabled]="productInfo.quantity == 1">-</button>
+      <h2>{{ productInfo.quantity }}</h2>
+      <button (click)="incQ()">+</button>
+    </div>
+    <button [disabled]="productData.stock == 0" (click)="addToCart()">Add To Cart</button>
+  </div>
+</div>

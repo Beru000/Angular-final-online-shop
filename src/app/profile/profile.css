@@ -1,0 +1,57 @@
+.container {
+  background-image: url('https://t4.ftcdn.net/jpg/02/32/92/55/360_F_232925587_st4gM8b3TJHtjjddCIUNyVyFJmZqMmn4.jpg');
+  height: 91.99vh;
+  display: flex;
+  padding: 30px 100px;
+  gap: 100px;
+  align-items: start;
+  justify-content: center;
+  color: white;
+  font-family: 'Tilt Neon', sans-serif;
+}
+
+.container img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-top: 100px;
+  border: 7px solid white;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 150px;
+  font-family: 'Tilt Neon', sans-serif;
+}
+
+.botom-info {
+  display: flex;
+  gap: 30px;
+  font-weight: bold;
+  font-family: 'Tilt Neon', sans-serif;
+}
+
+.update-info {
+  display: flex;
+  gap: 15px;
+  margin-top: 150px;
+  flex-direction: column;
+}
+
+.update-info button {
+  width: 200px;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  font-size: 18px;
+  font-family: 'Tilt Neon', sans-serif;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.update-info button:hover {
+  background-color: rgb(180, 168, 168);
+}
